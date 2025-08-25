@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival Booking</title>
+	<link rel="stylesheet" href="fest1.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+		color:pink;
+        }
+	
+
+        .image-scroll {
+            display: flex;
+            overflow-x: auto;
+            white-space: nowrap;
+            padding: 10px 0;
+           
+            border-radius: 10px;
+            background-color: #fff;
+            width: 100%; /* Full width */
+            max-width: 100%; /* Change this to control the width */
+        }
+
+        .image-scroll::-webkit-scrollbar {
+            height: 12px;
+        }
+
+        .image-scroll::-webkit-scrollbar-track {
+            background: #f0f0f0;
+        }
+
+        .image-scroll::-webkit-scrollbar-thumb {
+            background: #ff007f;
+            border-radius: 10px;
+        }
+
+        .image-scroll::-webkit-scrollbar-thumb:hover {
+            background: #ff8c00;
+        }
+
+        .image-scroll a {
+            display: inline-block;
+            margin-right: 10px; /* Space between images */
+        }
+
+        .image-scroll a img {
+            width: 200px; /* Fixed width */
+            height: 300px; /* Fixed height */
+            object-fit: cover; /* Maintain aspect ratio */
+            border-radius: 5px;
+            padding: 2px;
+            transition: opacity 0.3s ease;
+        }
+
+        .image-scroll a img:hover {
+            opacity: 0.7;
+        }
+
+        .form-container {
+            margin-top: 20px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin: 10px 0 5px;
+        }
+
+        input, select, button {
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #ff007f;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ff8c00;
+        }
+	#immg:hover{
+		 opacity: 0.7;
+	}
+    </style>
+</head>
+<body>
+    <header>
+        <h1 color="pink">Festopia</h1>
+	
+      <img src="logo.jpg" alt="Music Fest Image 1" width="150px" height="150px" border-radius="50px">
+
+        <nav>
+            <ul style="list-style: none; padding: 0; text-align: center;">
+                <li style="display: inline; margin-right: 15px;"><a href="Home">Home</a></li>
+                <li style="display: inline; margin-right: 15px;"><a href="#events">Sponsors</a></li>
+                <li style="display: inline; margin-right: 15px;"><a href="#book">Conclave</a></li>
+                <li style="display: inline;"><a href="#contact">Events</a></li>
+			                <li style="display: inline;"><a href="#contact">About Us</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About the Festival</h2>
+	<img src="con.jpg" alt="Music Fest Image 1" width="100%" height="500px" id="immg1">
+
+        <p>Join us for an unforgettable experience filled with music, art, and culture!</p>
+    </section>
+
+    <section id="events">
+        <h2>Upcoming Events</h2>
+        <div class="event">
+            <h3>Music Fest</h3>
+            <div class="image-scroll">
+                <a href="music1.html"><img src="taylor1.jpg" alt="Music Fest Image 1"></a>
+                <a href="reh1.html"><img src="reh1.jpg" alt="Music Fest Image 2"></a>
+                <a href="neha1.html"><img src="neha1.jpg" alt="Music Fest Image 3"></a>
+                <a href="shreya1.html"><img src="shreya1.jpg" alt="Music Fest Image 4"></a>
+		<a href="sing1.html"><img src="sing1.jpg" alt="Music Fest Image 1"></a>
+		 <a href="music1.html"><img src="taylor1.jpg" alt="Music Fest Image 1"></a>
+                <a href="reh1.html"><img src="reh1.jpg" alt="Music Fest Image 2"></a>
+                <a href="neha1.html"><img src="neha1.jpg" alt="Music Fest Image 3"></a>
+                <a href="shreya1.html"><img src="shreya1.jpg" alt="Music Fest Image 4"></a>
+               <a href="sing1.html"><img src="sing1.jpg" alt="Music Fest Image 1"></a>
+
+            </div>
+            <p>Date: July 10-12</p>
+            <p>Location: Central Park</p>
+        </div>
+	
+        <div class="event">
+            <h3>Dance Fest</h3>
+            <div class="image-scroll">
+                <a href="ma1.html"><img src="ma1.jpg" alt="Dance Fest Image 1"></a>
+                <a href="dancingstars.html"><img src="dance3.jpg" alt="Dance Fest Image 2"></a>
+                <a href="nrityagram1.html"><img src="nrityagram1.jpg" alt="Dance Fest Image 3"></a>
+                <a href="ma1.html"><img src="ma1.jpg" alt="Dance Fest Image 1"></a>
+                <a href="dancingstars.html"><img src="dance3.jpg" alt="Dance Fest Image 2"></a>
+                <a href="nrityagram1.html"><img src="nrityagram1.jpg" alt="Dance Fest Image 3"></a>
+		<a href="ma1.html"><img src="ma1.jpg" alt="Dance Fest Image 1"></a>
+                <a href="dancingstars.html"><img src="dance3.jpg" alt="Dance Fest Image 2"></a>
+                <a href="nrityagram1.html"><img src="nrityagram1.jpg" alt="Dance Fest Image 3"></a>
+            </div>
+            <p>Date: August 5-7</p>
+            <p>Location: Downtown</p>
+        </div>
+        <div class="event">
+            <h3>Stand Up Comedy</h3>
+            <div class="image-scroll">
+          
+                <a href="atul1.html"><img src="atul1.jpg" alt="Music Fest Image 2"></a>
+                <a href="pant1.html"><img src="pant1.jpg" alt="Music Fest Image 3"></a>
+                <a href="rahul1.html"><img src="rahul1.jpg" alt="Music Fest Image 4"></a>
+                <a href="atul1.html"><img src="atul1.jpg" alt="Music Fest Image 2"></a>
+                <a href="pant1.html"><img src="pant1.jpg" alt="Music Fest Image 3"></a>
+                <a href="rahul1.html"><img src="rahul1.jpg" alt="Music Fest Image 4"></a>
+                <a href="atul1.html"><img src="atul1.jpg" alt="Music Fest Image 2"></a>
+                <a href="pant1.html"><img src="pant1.jpg" alt="Music Fest Image 3"></a>
+                <a href="rahul1.html"><img src="rahul1.jpg" alt="Music Fest Image 4"></a>
+                
+            </div>
+            <p>Date: July 10-12</p>
+            <p>Location: Central Park</p>
+        </div>
+
+    </section>
+
+    <section id="book" class="form-container">
+        <h2>Book Your Tickets</h2>
+        <form id="booking-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="event">Select Event:</label>
+            <select id="event" name="event" required>
+                <option value="music-fest">Music Fest</option>
+                <option value="dance-fest">Dance Fest</option>
+            </select>
+            
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@festivalbooking.co</p>
+    </section>
+</body>
+</html>
